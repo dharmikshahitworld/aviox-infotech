@@ -1,0 +1,26 @@
+// global.scss
+
+// 1️⃣ Override Bootstrap default variables here
+$primary: #141C26;
+$secondary: #028290;
+$light: #f8f9fa;
+$dark: #081c2f;
+$white: #ffffff;
+
+// 2️⃣ Import Bootstrap SCSS
+@import "bootstrap/scss/bootstrap";
+
+// 3️⃣ Your custom global styles
+:root {
+  --bs-primary: #{$primary};
+  --bs-secondary: #{$secondary};
+  --bs-light: #{$light};
+  --bs-dark: #{$dark};
+  --bs-white: #{$white};
+}
+
+html, body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bs-light);
+  color: var(--bs-dark);
+}
